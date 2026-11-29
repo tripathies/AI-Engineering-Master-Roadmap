@@ -26,6 +26,7 @@ GitHub renders the editable Mermaid diagrams in the [`diagrams/`](diagrams/READM
 - [09 — How all eight domains connect](docs/09-how-domains-connect.md)
 - [10 — Practical projects](docs/10-practical-projects.md)
 - [Exact 160-concept register and coverage rules](docs/00-master-syllabus.md)
+- [Comprehensive study checklist, mastery gates and project sign-offs](docs/11-study-checklist.md)
 
 ## How to study each concept
 
