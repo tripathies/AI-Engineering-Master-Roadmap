@@ -1,5 +1,7 @@
 # 07 — Deployment and MLOps
 
+**Companion diagrams:** [Deployment and MLOps diagrams](../diagrams/07-deployment-mlops.md) · [What runs in containers, Kubernetes and on GPUs?](../diagrams/deployment-decision-tree.md)
+
 ## Outcome
 Package application and model workloads, promote tested versions through environments, select the right runtime, scale safely and operate production services.
 
