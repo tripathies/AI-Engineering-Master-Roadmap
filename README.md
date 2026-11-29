@@ -17,6 +17,10 @@ A structured, engineering-first curriculum for designing, building, evaluating, 
 | 07 | [Deployment and MLOps](docs/07-deployment-and-mlops.md) | Package, release, scale, monitor and roll back production AI workloads. |
 | 08 | [AI Security and Governance](docs/08-ai-security-and-governance.md) | Protect data, models, tools, users and enterprise operations. |
 
+## Architecture diagrams
+
+GitHub renders the editable Mermaid diagrams in the [`diagrams/`](diagrams/README.md) index. The set includes one diagram page for every domain, all seven RAG patterns, a deployment decision tree, an AI gateway, evaluation lifecycle, security boundaries and a cross-cloud reference architecture.
+
 ## Engineering synthesis
 
 - [09 — How all eight domains connect](docs/09-how-domains-connect.md)
