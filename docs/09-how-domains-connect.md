@@ -1,5 +1,7 @@
 # 09 — How All Eight Domains Connect
 
+**Companion diagrams:** [All domain diagrams](../diagrams/README.md) · [Enterprise cloud reference architecture](../diagrams/enterprise-cloud-reference.md)
+
 The domains are not eight isolated subjects. They form one production system. Each domain owns a different failure surface, and a mature engineer can trace an outcome across all of them.
 
 ## Integrated enterprise AI architecture
