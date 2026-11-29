@@ -3,6 +3,8 @@
 ## Outcome
 Build a knowledge system that retrieves relevant, permission-appropriate evidence and gives an LLM enough context to answer with traceable citations.
 
+**Companion diagrams:** [RAG pipeline diagrams](../diagrams/03-rag-engineering.md) · [Seven RAG patterns compared](../diagrams/rag-patterns.md)
+
 ## What is RAG?
 Retrieval-Augmented Generation (RAG) combines information retrieval with language generation. Instead of relying only on knowledge encoded in model parameters, the application retrieves relevant content from an external corpus at query time and supplies it to the model as context. RAG is useful when knowledge changes frequently, is private, must be cited, or is too large to fit into a prompt.
 
